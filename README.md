@@ -1,6 +1,6 @@
 # Install-Printer
 
-Automate printer installation from a direct driver link.
+Powershell function that automates printer installation from a direct driver link.
 
 ## Requirements
 
@@ -44,7 +44,7 @@ if (-not (Select-String -LiteralPath $profilePath -SimpleMatch $loadCommand -Qui
 
 The function is now available as `Install-Printer` in future sessions. The profile setup is per user; installing a printer still requires an elevated PowerShell session.
 
-## Install a Printer
+## How to install a printer with this function
 
 Run PowerShell as Administrator, load the function using one of the methods above, then provide the printer and driver details:
 
